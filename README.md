@@ -1,6 +1,8 @@
 # Noséquè
 
-Aplicació web estàtica en català de divulgació cultural, lingüística i geogràfica amb estètica artesanal de llibreta d'esbossos i aquarel·la, preparada per publicar-se directament a **GitHub Pages**.
+Aplicació web estàtica en català de divulgació cultural, lingüística i geogràfica amb estètica artesanal de llibreta d'esbossos i aquarel·la. És una web estàtica: no necessita compilació ni servidor especial.
+
+🌐 **[noseque.mehillana.cat](https://noseque.mehillana.cat)**
 
 ## Estructura del projecte
 
@@ -47,11 +49,9 @@ Obre `articles.json` i afegeix un nou objecte dins de l'array principal respecta
 * **`categoria`:** Ha de coincidir exactament amb `"Llengua"`, `"Geografia"` o `"Cultura"`.
 * **`explicacio`:** Array de cadenes de text; cada element es renderitza com un paràgraf `<p>` independent.
 
-## Desplegament a GitHub Pages
+## Publicació
 
-1. Puja tots els fitxers a la branca principal del teu repositori públic a GitHub.
-2. Ves a **Settings → Pages**.
-3. A **Source**, selecciona **Deploy from a branch**, tria la branca `main` i la carpeta `/ (root)`, i fes clic a **Save**.
+Copia tots els fitxers del repositori a la carpeta pública de qualsevol servidor web.
 
 > **Nota tècnica:** Per provar el projecte en local abans de pujar-lo, cal obrir-lo mitjançant un servidor HTTP local (per exemple, `py -m http.server 8000`) i no amb doble clic directe (`file://`), ja que els navegadors bloquegen les peticions `fetch()` sobre fitxers locals per política CORS.
 
