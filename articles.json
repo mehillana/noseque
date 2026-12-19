@@ -1,5 +1,56 @@
 [
   {
+    "id": "art-preus-nadal-2026",
+    "data": "2026-12-19",
+    "categoria": "Actualitat",
+    "titol": "Preus de Nadal 2026: la pularda s'enfila un 72% i els torrons, un 25% en tres anys",
+    "explicacio": [
+      "Parar taula per Nadal costa més aquest any. Segons el primer seguiment de preus de l'OCU, recollit pel Diari Més el 3 de desembre de 2026, els aliments frescos típics de les festes s'han encarit de mitjana un 8,6% en un any, la pujada més gran des del 2018. La pularda és el producte que més s'ha disparat (+72%), seguida de les cloïsses (+27%), el llobarro (+15%), les angules (+14%) i els percebes (+11%). En canvi, el besuc (−27%) i les ostres (−20%) han baixat.",
+      "Els dolços tampoc no s'escapen: un estudi de Facua amb 141 productes de sis grans cadenes de supermercats conclou que torrons, bombons, mantegades i polvorons han pujat de mitjana un 25,5% des del 2023. Una part de la culpa és l'encariment de l'ametlla. Per estalviar, els peixaters recomanen comprar amb antelació i congelar, perquè avisen que en alguns productes els preus poden arribar a pujar fins a un 60% els dies just abans de Nadal i Cap d'Any."
+    ]
+  },
+  {
+    "id": "art-pirineu-frances-sorpreses",
+    "data": "2026-12-19",
+    "categoria": "Geografia",
+    "titol": "El Pirineu francès sorprenent: un forn solar de 3.500 °C, el tren més alt de França i una cascada de 422 metres",
+    "explicacio": [
+      "A Font-Romeu-Odeillo-Via, a la Cerdanya del nord, hi ha el forn solar més gran del món. Construït entre 1962 i 1968, concentra la llum del sol amb 63 miralls mòbils sobre un gran reflector parabòlic i pot arribar a uns 3.500 °C. No serveix per fer electricitat, sinó per provar materials en condicions extremes. El seu precedent, el forn de Mont-Louis del 1949, va ser el primer d'aquest tipus al món i encara funciona.",
+      "Ben a prop hi passa el Tren Groc, una línia de via mètrica de 63 quilòmetres entre Vilafranca de Conflent i la Tor de Querol. La seva estació de Bolquera, a 1.593 metres, és la més alta de la xarxa ferroviària francesa, i la línia creua el pont de Gisclard, l'únic pont penjant ferroviari encara en servei a França.",
+      "Més a l'oest, als Alts Pirineus, el circ de Gavarnie amaga la cascada més alta de la França continental: uns 422 metres de caiguda en dos salts, el més llarg de 281 metres. Victor Hugo va definir aquest amfiteatre de roca com un «objecte impossible i extraordinari»."
+    ]
+  },
+  {
+    "id": "art-pobles-petits-allunyats",
+    "data": "2026-12-18",
+    "categoria": "Geografia",
+    "titol": "Sant Jaume de Frontanyà i Gisclareny: els dos pobles més petits de Catalunya són al Berguedà",
+    "explicacio": [
+      "Sant Jaume de Frontanyà, al Berguedà, és el municipi amb menys habitants de Catalunya: segons les últimes dades del padró, publicades el novembre de 2026, hi viuen 24 persones. Al segle XIX en tenia 465. El poble són poc més d'una vintena de cases arrenglerades en dos carrers, el de Dalt i el de Baix, al voltant d'una imponent església romànica del segle XI, una estampa de postal que fa anys que visiten turistes i excursionistes.",
+      "El segon de la llista és el seu veí Gisclareny, també al Berguedà, amb una trentena d'habitants i les cases escampades per la vall de Saldes i Gisclareny, dominada per l'església de la Mare de Déu del Roser. Durant anys, tots dos s'han anat passant el «títol» de poble més petit. El repte és el mateix per a tots dos: mantenir-se vius amb serveis bàsics. A Sant Jaume de Frontanyà ja hi ha fibra òptica, i l'Ajuntament vol convertir la rectoria vella en un restaurant i un habitatge."
+    ]
+  },
+  {
+    "id": "art-yakisoba",
+    "data": "2026-12-18",
+    "categoria": "Gastronomia",
+    "titol": "Yakisoba: els «fideus de fajol» que no porten ni un gram de fajol",
+    "explicacio": [
+      "El yakisoba és un dels plats més populars del Japó: fideus saltats a la planxa amb carn de porc, col, ceba i pastanaga, amarats d'una salsa dolça i salada semblant a la Worcestershire. El nom vol dir literalment «soba a la planxa», i soba és la paraula japonesa per al fajol. Però hi ha una trampa: els fideus del yakisoba no són de fajol, sinó fideus de blat d'estil xinès, molt semblants als del ramen.",
+      "La confusió ve del fet que, en japonès, soba també s'usa de manera genèrica per a molts tipus de fideus. El plat va aparèixer a les parades de menjar del Japó cap als anys trenta i avui es troba a qualsevol festa popular o botiga de conveniència. Una de les versions més famoses és la de Fujinomiya, a la prefectura de Shizuoka, que va guanyar les dues primeres edicions del B-1 Grand Prix, el concurs japonès de cuina popular i econòmica."
+    ]
+  },
+  {
+    "id": "art-mehillana",
+    "data": "2026-12-19",
+    "categoria": "Cultura",
+    "titol": "/mehillana: programari lliure en català fet des de Sant Cugat del Vallès",
+    "explicacio": [
+      "Darrere de Noséquè hi ha mehillana, el projecte de l'Etienne González Zárate, que des de Sant Cugat del Vallès crea programari de codi obert en català per resoldre problemes quotidians. La pregunta que el guia és senzilla: per què no impulsar la tecnologia en català? D'aquí han sortit Lavender (un calendari que entén frases escrites), Naan (un xat xifrat), LocalTeach (una alternativa lliure a Google Classroom), Ateneu (cursos interactius gratuïts), Projectai, Farmia, La Conferència i el llenguatge Chaufa.",
+      "Ara mehillana fa un gran pas com a projecte independent: totes les eines passaran a un servidor propi amb el domini mehillana.cat, on cada aplicació tindrà el seu subdomini, previst per a principis de 2027. També ha posat en marxa els Premis mehillana de Tecnologia, una convocatòria sempre oberta: qualsevol persona pot enviar el seu projecte tecnològic, un jurat el valora i els resultats es publiquen cada mes. Tot el codi és obert i es pot consultar a github.com/mehillana."
+    ]
+  },
+  {
     "id": "art-claude-ia",
     "data": "2026-11-22",
     "categoria": "Cultura",
@@ -878,7 +929,7 @@
       "En diverses cultures de l'Àfrica occidental, com entre els ioruba o els akan, tambors de tensió variable permeten reproduir els contorns tonals i rítmics de les llengües parlades.",
       "Com que aquests idiomes són tonals, els oients entrenats poden entendre frases i proverbis a quilòmetres de distància sense utilitzar un codi alfabètic artificial."
     ]
-  },  
+  },
   {
     "id": "art-actualitat-desembre-2026",
     "data": "2026-12-17",
@@ -888,7 +939,6 @@
       "A mitjan desembre de 2026, l'agenda informativa se centra en el tancament dels pressupostos municipals i autonòmics, l'inici de les operacions sortida de les festes nadalenques i la davallada tèrmica típica del solstici d'hivern.",
       "Alhora, els mitjans fan balanç de l'any en àmbits com la intel·ligència artificial generativa, la transició energètica i els reptes de mobilitat i habitatge a les grans àrees metropolitanes com Barcelona i el seu cinturó."
     ]
-  
   },
   {
     "id": "art-nadal-origens-tradicions",
