@@ -47,7 +47,7 @@
     "titol": "/mehillana: programari lliure en català fet des de Sant Cugat del Vallès",
     "explicacio": [
       "Darrere de Noséquè hi ha mehillana, el projecte de l'Etienne González Zárate, que des de Sant Cugat del Vallès crea programari de codi obert en català per resoldre problemes quotidians. La pregunta que el guia és senzilla: per què no impulsar la tecnologia en català? D'aquí han sortit Lavender (un calendari que entén frases escrites), Naan (un xat xifrat), LocalTeach (una alternativa lliure a Google Classroom), Ateneu (cursos interactius gratuïts), Projectai, Farmia, La Conferència i el llenguatge Chaufa.",
-      "Ara mehillana fa un gran pas com a projecte independent: totes les eines passaran a un servidor propi amb el domini mehillana.cat, on cada aplicació tindrà el seu subdomini, previst per a principis de 2027. També ha posat en marxa els Premis mehillana de Tecnologia, una convocatòria sempre oberta: qualsevol persona pot enviar el seu projecte tecnològic, un jurat el valora i els resultats es publiquen cada mes. Tot el codi és obert i es pot consultar a github.com/mehillana."
+      "Ara mehillana fa un gran pas com a projecte independent: a principis de 2027 estrena un servidor propi a casa, mentre les eines continuen a mehillana.github.io. També ha posat en marxa els Premis mehillana de Tecnologia, una convocatòria sempre oberta: qualsevol persona pot enviar el seu projecte tecnològic, un jurat el valora i els resultats es publiquen cada mes. Tot el codi és obert i es pot consultar a github.com/mehillana."
     ]
   },
   {
