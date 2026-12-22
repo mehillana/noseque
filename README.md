@@ -2,7 +2,7 @@
 
 Aplicació web estàtica en català de divulgació cultural, lingüística i geogràfica amb estètica artesanal de llibreta d'esbossos i aquarel·la. És una web estàtica: no necessita compilació ni servidor especial.
 
-🌐 **[noseque.mehillana.cat](https://noseque.mehillana.cat)**
+🌐 **[mehillana.github.io/noseque](https://mehillana.github.io/noseque/)**
 
 ## Estructura del projecte
 
