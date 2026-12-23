@@ -655,7 +655,7 @@
       const contenidor = document.getElementById("feedContainer");
 
       try {
-        const resposta = await fetch(JSON_URL);
+        const resposta = await fetch(JSON_URL, { cache: "no-cache" });   // sempre la llista més nova
         if (!resposta.ok) {
           throw new Error(`HTTP ${resposta.status}`);
         }
