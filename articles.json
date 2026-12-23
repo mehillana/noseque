@@ -1,5 +1,137 @@
 [
   {
+    "id": "art-marato-2026",
+    "data": "2026-12-23",
+    "categoria": "Actualitat",
+    "titol": "La Marató 2026: malalties neurodegeneratives i neuromusculars, i la cura de qui cuida",
+    "explicacio": [
+      "La 35a edició de La Marató de 3Cat es va fer el diumenge 13 de desembre de 2026 i es va dedicar a les malalties neurodegeneratives i neuromusculars: malalties incurables i irreversibles que sovint es detecten tard i de les quals encara no se'n coneixen bé les causes. Aquesta edició també va posar el focus en la necessitat de cuidar les persones cuidadores.",
+      "Al final de la nit, el marcador va arribar als 8.822.164 euros, una xifra que encara creixerà: els donatius es poden fer fins al 31 de març. Els diners es destinen a la sensibilització social sobre aquestes malalties i a la recerca científica per conèixer-ne les causes i els factors de risc."
+    ],
+    "fonts": [
+      {
+        "nom": "3CatInfo: La Marató 2026 se centrarà en les malalties neurodegeneratives i neuromusculars",
+        "url": "https://www.3cat.cat/3catinfo/la-marato-2026-se-centrara-en-les-malalties-neurodegeneratives-i-neuromusculars/noticia-amp/3392972/"
+      },
+      {
+        "nom": "Diari Més: la recaptació de la nit",
+        "url": "https://www.diarimes.com/ca/actualitat/261214/marato-3cat-als-8-822-164-d-euros-recaptacio-per-lluita-les-malalties-degeneratives_246834.html"
+      }
+    ]
+  },
+  {
+    "id": "art-raim-cap-dany",
+    "data": "2026-12-23",
+    "categoria": "Cultura",
+    "titol": "Dotze grans de raïm per Cap d'Any: una tradició més jove (i més comercial) del que sembla",
+    "explicacio": [
+      "La teoria més estesa diu que el costum de menjar dotze grans de raïm amb les campanades va néixer el 1909, quan a les comarques d'Alacant hi va haver una collita de raïm tan abundant que els productors van popularitzar-ne el consum per Cap d'Any per donar sortida a l'excés. Cada gra representa un mes de l'any nou.",
+      "Hi ha diaris de finals del segle XIX que ja en parlen, així que el 1909 seria més aviat l'any que la tradició es va popularitzar. I un detall de llengua: per Cap d'Any mengem dotze grans de raïm, no dotze raïms (el raïm és el conjunt) ni dotze «grams»."
+    ],
+    "fonts": [
+      {
+        "nom": "3CatInfo: per què mengem raïm per Cap d'Any",
+        "url": "https://www.3cat.cat/3catinfo/per-que-mengem-raim-per-cap-dany-de-lherencia-dels-romans-a-linteres-economic/noticia-amp/3202991/"
+      },
+      {
+        "nom": "Betevé: 12 grans de raïm, no 12 raïms",
+        "url": "https://beteve.cat/cultura/12-raims-cap-any/"
+      }
+    ]
+  },
+  {
+    "id": "art-fira-santa-llucia",
+    "data": "2026-12-23",
+    "categoria": "Cultura",
+    "titol": "La Fira de Santa Llúcia: el mercat de Nadal més antic de Barcelona, documentat des del 1786",
+    "explicacio": [
+      "La primera referència escrita a la Fira de Santa Llúcia és del 1786, al dietari «Calaix de sastre» del baró de Maldà, tot i que llavors ja era una celebració molt popular. Des de sempre es fa a tocar de la Catedral, prop de la capella on es venerava santa Llúcia, la patrona de les modistes i de la vista.",
+      "Avui és una fira especialitzada en figures de pessebre, molsa, avets i decoració de Nadal, i se celebra des de finals de novembre fins al 23 de desembre a l'avinguda de la Catedral."
+    ],
+    "fonts": [
+      {
+        "nom": "Fira de Santa Llúcia: història",
+        "url": "https://en.firadesantallucia.cat/historia.php"
+      },
+      {
+        "nom": "Betevé: la història de la fira",
+        "url": "https://beteve.cat/historia/historia-fira-santa-llucia-barcelona/"
+      },
+      {
+        "nom": "Ajuntament de Barcelona: Fira de Santa Llúcia",
+        "url": "https://barcelona.cat/culturapopular/en/node/776"
+      }
+    ]
+  },
+  {
+    "id": "art-pastorets-folch-torres",
+    "data": "2026-12-23",
+    "categoria": "Cultura",
+    "titol": "Els Pastorets de Folch i Torres: l'obra de teatre més representada de Catalunya va néixer el 1916",
+    "explicacio": [
+      "«Els Pastorets o l'adveniment de l'Infant Jesús» de Josep Maria Folch i Torres es va estrenar la nit de Nadal del 1916 al Coliseu Pompeia de Barcelona, per encàrrec dels caputxins. Amb un llenguatge planer i la parella còmica d'en Lluquet i en Rovelló, va fer les representacions nadalenques més lúdiques i pensades per a tota la família.",
+      "Més d'un segle després és la versió dels Pastorets que més grups representen. N'hi ha d'altres de molt populars, com «L'estel de Natzaret» de Ramon Pàmies (1903) i «El bressol de Jesús» de Frederic Soler, Pitarra."
+    ],
+    "fonts": [
+      {
+        "nom": "NacióDigital: cent anys d'«Els Pastorets»",
+        "url": "https://naciodigital.cat/sabadell/cent-anys-dels-pastorets-lencis-perdurable-del-nadal_165213_102.html"
+      },
+      {
+        "nom": "Diccionari de la Literatura Catalana: Els pastorets o l'adveniment de l'infant Jesús",
+        "url": "https://www.enciclopedia.cat/diccionari-de-la-literatura-catalana/els-pastorets-o-ladveniment-de-linfant-jesus"
+      },
+      {
+        "nom": "Gran Enciclopèdia Catalana: pastorets",
+        "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/pastorets"
+      }
+    ]
+  },
+  {
+    "id": "art-pica-estats",
+    "data": "2026-12-23",
+    "categoria": "Geografia",
+    "titol": "La pica d'Estats: el sostre de Catalunya fa 3.143 metres i és a la frontera amb França",
+    "explicacio": [
+      "La pica d'Estats és el cim més alt de Catalunya, amb 3.143 metres. És al sector central dels Pirineus axials, entre el Pallars Sobirà i l'Arieja, a la frontera entre l'Estat espanyol i l'Estat francès i a prop d'Andorra, dins del Parc Natural de l'Alt Pirineu.",
+      "De fet té tres puntes molt juntes que sovint es confonen: la central (3.143 m), el pic Verdaguer, a l'oest (uns 3.129 m), i la punta de Gabarró, a l'est (3.114 m), on hi ha el vèrtex geodèsic que porta el nom de Pica d'Estats."
+    ],
+    "fonts": [
+      {
+        "nom": "Gran Enciclopèdia Catalana: pica d'Estats",
+        "url": "https://www.enciclopedia.cat/EC-GEC-0025181"
+      },
+      {
+        "nom": "Betevé: com es mesura l'altitud de les muntanyes",
+        "url": "https://beteve.cat/medi-ambient/com-mesura-altitud-muntanyes/"
+      }
+    ]
+  },
+  {
+    "id": "art-torro-agramunt",
+    "data": "2026-12-23",
+    "categoria": "Gastronomia",
+    "titol": "El torró d'Agramunt: mel, ametlles o avellanes i una indicació geogràfica protegida",
+    "explicacio": [
+      "El torró d'Agramunt és una massa feta amb mel, ametlles o avellanes pelades i torrades, sucre, clara d'ou i neula. Només es pot elaborar i envasar dins del terme municipal d'Agramunt, a l'Urgell, i ha de tenir la qualitat de les categories «suprema» o «extra».",
+      "És una Indicació Geogràfica Protegida (IGP) de la Unió Europea des del 2002. Abans ja tenia protecció: va néixer com a Denominació Genèrica de Qualitat «Torró d'Agramunt» el 1984."
+    ],
+    "fonts": [
+      {
+        "nom": "Ministeri d'Agricultura: plec de condicions de la IGP",
+        "url": "https://www.mapa.gob.es/images/es/torro-agramunt_2022_06_01_tcm30-209914.pdf"
+      },
+      {
+        "nom": "Reglament (CE) 1241/2002 (WIPO Lex)",
+        "url": "https://www.wipo.int/wipolex/en/text/217190"
+      },
+      {
+        "nom": "Ordre ARP/151/2025 (vLex)",
+        "url": "https://vlex.es/vid/ordre-arp-151-2025-1090941240"
+      }
+    ]
+  },
+  {
     "id": "art-caganer",
     "data": "2026-12-23",
     "categoria": "Cultura",
@@ -1156,8 +1288,19 @@
     "categoria": "Política",
     "titol": "Pasqual Maragall: l'arquitecte de la Barcelona olímpica i president de la Generalitat",
     "explicacio": [
+      "Pasqual Maragall va morir el 13 de desembre de 2026 a Barcelona, als 85 anys.",
       "Alcalde de Barcelona entre 1982 i 1997 i president de la Generalitat de Catalunya entre 2003 i 2006, Pasqual Maragall va transformar profundament la capital catalana gràcies a l'impuls dels Jocs Olímpics de 1992.",
       "La seva etapa a la Generalitat va estar marcada pel govern tripartit (PSC, ERC i ICV) i per l'elaboració i aprovació del nou Estatut d'Autonomia de Catalunya del 2006, abans de fer públic el 2007 que patia Alzheimer i fundar la Fundació Pasqual Maragall per a la recerca contra la malaltia."
+    ],
+    "fonts": [
+      {
+        "nom": "Diari Més: mor als 85 anys Pasqual Maragall",
+        "url": "https://www.diarimes.com/ca/actualitat/catalunya/261213/mor-als-85-anys-pasqual-maragall-expresident-generalitat-i-alcalde-barcelona-olimpica_246797.html"
+      },
+      {
+        "nom": "Catalan News: obituari",
+        "url": "https://www.catalannews.com/politics/item/former-catalan-president-pasqual-maragall-passes-away-aged-85"
+      }
     ]
   },
   {

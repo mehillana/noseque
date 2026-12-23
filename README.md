@@ -58,3 +58,11 @@ Copia tots els fitxers del repositori a la carpeta pública de qualsevol servido
 ## Llicència
 
 Aquest projecte es distribueix sota la llicència **MIT**. Consulta el fitxer `LICENSE` per a més detalls.
+
+## Fonts
+
+Cada article nou porta un camp `fonts` amb almenys una font enllaçada (organismes oficials, enciclopèdies o mitjans de comunicació), que surt al final de l'article. A dalt de la pàgina s'avisa que alguna informació pot estar desfasada.
+
+```json
+"fonts": [{"nom": "Nom de la font", "url": "https://..."}]
+```
