@@ -13,9 +13,9 @@ Aplicació web estàtica en català de divulgació cultural, lingüística i geo
 ├── LICENSE             # Llicència MIT del codi font
 ├── README.md           # Documentació tècnica del repositori
 ├── logo-noseque.png    # Logotip principal de la capçalera (opcional, té fallback)
-├── deco-esquerra.png   # Il·lustració decorativa lateral esquerra (opcional)
-├── deco-dreta.png      # Il·lustració decorativa lateral dreta (opcional)
-└── avatar-autor.png    # Icona o avatar del peu de pàgina (opcional)
+├── deco-esquerra.webp   # Il·lustració decorativa lateral esquerra (opcional)
+├── deco-dreta.webp      # Il·lustració decorativa lateral dreta (opcional)
+└── avatar-autor.webp    # Icona o avatar del peu de pàgina (opcional)
 ```
 
 ## Com funciona el codi
