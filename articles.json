@@ -1,12 +1,91 @@
 [
   {
+    "id": "art-caganer",
+    "data": "2026-12-23",
+    "categoria": "Cultura",
+    "titol": "El caganer: la figura més irreverent del pessebre català té uns 300 anys",
+    "explicacio": [
+      "El caganer, el pagès amb barretina que fa les seves necessitats en un racó del pessebre, és una de les figures més buscades del Nadal català. Segons l'associació Amics del Caganer, ja apareixia a les rajoles d'oficis del segle XVI, però no va entrar als pessebres fins a finals del segle XVII o començaments del XVIII, en ple barroc, un estil amic del realisme i de l'exageració.",
+      "Per què hi és? La tradició diu que les femtes adoben la terra i que posar-lo al pessebre porta sort i bones collites per a l'any nou. Avui se'n fan de futbolistes, polítics i famosos, una manera d'abaixar els poderosos al nivell de tothom."
+    ],
+    "fonts": [
+      {
+        "nom": "Betevé: l'origen del caganer",
+        "url": "https://beteve.cat/societat/origen-caganer-pessebre/"
+      },
+      {
+        "nom": "VilaWeb: la història del caganer",
+        "url": "https://www.vilaweb.cat/noticies/el-caganer-la-figura-mes-emblematica-i-mediatica-del-pessebre-catala/"
+      },
+      {
+        "nom": "Ajuntament de Barcelona: el caganer",
+        "url": "https://barcelona.cat/culturapopular/en/festivals-and-traditions/festival-characters-and-elements/caganer"
+      }
+    ]
+  },
+  {
+    "id": "art-sant-esteve",
+    "data": "2026-12-23",
+    "categoria": "Cultura",
+    "titol": "Per què Sant Esteve és festa a Catalunya i no a la resta de l'Estat",
+    "explicacio": [
+      "El 26 de desembre és festiu a Catalunya i a bona part d'Europa, però no a la resta de l'Estat. L'explicació més acceptada mira a l'edat mitjana: quan el país formava part de la Marca Hispànica de l'imperi carolingi, les famílies es reunien per Nadal a la casa pairal i necessitaven l'endemà per tornar a casa. D'aquí la dita «Per Nadal, cada ovella al seu corral; per Sant Esteve, cadascú a casa seva».",
+      "Els canelons, el plat estrella del dia, són més recents: els van portar els cuiners italians que treballaven a Barcelona al segle XIX, i es van fer populars perquè permetien aprofitar la carn sobrant de l'escudella i el rostit de Nadal."
+    ],
+    "fonts": [
+      {
+        "nom": "NacióDigital: per què Sant Esteve és festiu a Catalunya",
+        "url": "https://naciodigital.cat/societat/sant-esteve-es-festiu-catalunya-no-espanya.html"
+      },
+      {
+        "nom": "Betevé: una tradició d'origen carolingi",
+        "url": "https://beteve.cat/cultura/sant-esteve-tradicio-que-te-els-origens-a-limperi-carolingi/"
+      }
+    ]
+  },
+  {
+    "id": "art-andorra-llei-llengua-2024",
+    "data": "2026-12-23",
+    "categoria": "Llengua",
+    "titol": "Andorra té una llei nova del català des del 2024: la Llei de la llengua pròpia i oficial",
+    "explicacio": [
+      "L'article 2 de la Constitució d'Andorra (1993) diu que «la llengua oficial de l'Estat és el català». Durant 25 anys, aquest article es va desplegar amb la Llei d'ordenació de l'ús de la llengua oficial, aprovada el 1999.",
+      "El 25 d'abril de 2024 el Consell General va aprovar la Llei 6/2024 de la llengua pròpia i oficial. Regula l'ús del català a l'Administració, el turisme, la toponímia, l'educació i els mitjans de comunicació, i preveu un debat anual sobre la llengua al Consell General."
+    ],
+    "fonts": [
+      {
+        "nom": "Constitució del Principat d'Andorra",
+        "url": "https://www.consellgeneral.ad/fitxers/documents/constitucio/copy_of_constitucio-dandorra-catala.pdf"
+      },
+      {
+        "nom": "Llei 6/2024 de la llengua pròpia i oficial (Legislationline)",
+        "url": "https://legislationline.org/taxonomy/term/27843"
+      }
+    ]
+  },
+  {
     "id": "art-preus-nadal-2026",
     "data": "2026-12-19",
     "categoria": "Actualitat",
     "titol": "Preus de Nadal 2026: la pularda s'enfila un 72% i els torrons, un 25% en tres anys",
     "explicacio": [
       "Parar taula per Nadal costa més aquest any. Segons el primer seguiment de preus de l'OCU, recollit pel Diari Més el 3 de desembre de 2026, els aliments frescos típics de les festes s'han encarit de mitjana un 8,6% en un any, la pujada més gran des del 2018. La pularda és el producte que més s'ha disparat (+72%), seguida de les cloïsses (+27%), el llobarro (+15%), les angules (+14%) i els percebes (+11%). En canvi, el besuc (−27%) i les ostres (−20%) han baixat.",
-      "Els dolços tampoc no s'escapen: un estudi de Facua amb 141 productes de sis grans cadenes de supermercats conclou que torrons, bombons, mantegades i polvorons han pujat de mitjana un 25,5% des del 2023. Una part de la culpa és l'encariment de l'ametlla. Per estalviar, els peixaters recomanen comprar amb antelació i congelar, perquè avisen que en alguns productes els preus poden arribar a pujar fins a un 60% els dies just abans de Nadal i Cap d'Any."
+      "Els dolços tampoc no s'escapen: un estudi de Facua amb 141 productes de sis grans cadenes de supermercats conclou que torrons, bombons, mantegades i polvorons han pujat de mitjana un 25,5% des del 2023. Una part de la culpa és l'encariment de l'ametlla. Per estalviar, els peixaters recomanen comprar amb antelació i congelar, perquè avisen que en alguns productes els preus poden arribar a pujar fins a un 60% els dies just abans de Nadal i Cap d'Any.",
+      "Actualització: en la segona presa de preus, publicada el 17 de desembre, l'OCU situava la pujada interanual en un 8,7%. Ara les cloïsses encapçalen la llista (+51%), seguides de la pularda (+27%) i el llobarro (+16%)."
+    ],
+    "fonts": [
+      {
+        "nom": "OCU: primera presa de preus (3 de desembre de 2026)",
+        "url": "https://www.ocu.org/alimentacion/alimentos/notas-de-prensa/preciosalimentosnavidenos"
+      },
+      {
+        "nom": "OCU: segona presa de preus (17 de desembre de 2026)",
+        "url": "https://www.ocu.org/alimentacion/alimentos/notas-de-prensa/preciosalimentosnavidad2ola"
+      },
+      {
+        "nom": "Diari Més",
+        "url": "https://www.diarimes.com/es/actualidad/261203/navidad-sale-cara-marisco-sube-8-6-ano_245753.html"
+      }
     ]
   },
   {
@@ -58,6 +137,12 @@
     "explicacio": [
       "Claude és la família de models d'intel·ligència artificial creada per Anthropic, empresa fundada el 2021 per Dario i Daniela Amodei. El nom és un homenatge a Claude Shannon, el matemàtic que va formular la teoria de la informació el 1948.",
       "Els models de la sèrie Claude 3 i posteriors permeten processar finestres de context de fins a 200.000 tokens (unes 150.000 paraules), fet que facilita analitzar fitxers de codi complets, documentació extensa i múltiples arxius d'un repositori en una sola sessió."
+    ],
+    "fonts": [
+      {
+        "nom": "Documentació d'Anthropic: finestres de context",
+        "url": "https://docs.claude.com/en/docs/build-with-claude/context-windows"
+      }
     ]
   },
   {
@@ -68,6 +153,12 @@
     "explicacio": [
       "Al mig del riu Bidasoa, entre Irun (Guipúscoa) i Hendaia (França), hi ha un illot deshabitat d'uns 6.820 m² (aproximadament 200 metres de llargada) anomenat illa dels Faisans.",
       "És un condomini administrat conjuntament per Espanya i França: de l'1 de febrer al 31 de juliol l'administració correspon a Espanya, i de l'1 d'agost al 31 de gener passa a mans de França, un sistema vinculat històricament als acords fronterers del Tractat dels Pirineus (1659) i del Tractat de Baiona (1856)."
+    ],
+    "fonts": [
+      {
+        "nom": "Public Sénat: el condomini més petit del món",
+        "url": "https://www.publicsenat.fr/actualites/politique/l-ile-des-faisans-a-la-frontiere-franco-espagnole-le-plus-petit-condominium-au"
+      }
     ]
   },
   {
@@ -98,6 +189,12 @@
     "explicacio": [
       "El municipi de Llívia, a la Cerdanya, té una superfície d'uns 12,83 km² i queda separat de la resta de Catalunya pel territori de l'Alta Cerdanya, a l'estat francès.",
       "El seu origen es remunta al Tractat dels Pirineus de 1659: mentre que es van cedir a França trenta-tres pobles de la Cerdanya, Llívia va mantenir-se sota sobirania espanyola pel seu estatus de vila reconegut per Carles V el 1528."
+    ],
+    "fonts": [
+      {
+        "nom": "Gran Enciclopèdia Catalana: Llívia",
+        "url": "https://www.enciclopedia.cat/EC-GEC-0037853"
+      }
     ]
   },
   {
@@ -108,16 +205,37 @@
     "explicacio": [
       "A diferència d'altres estats on conviuen diverses llengües oficials, l'article 2.1 de la Constitució d'Andorra de 1993 estableix el català com l'única llengua oficial de l'Estat.",
       "En conjunt, el català es parla en quatre estats europeus (Espanya, França, Andorra i Itàlia, a la ciutat sarda de l'Alguer) i compta amb prop de 10 milions de parlants."
+    ],
+    "fonts": [
+      {
+        "nom": "Constitució del Principat d'Andorra (Consell General)",
+        "url": "https://www.consellgeneral.ad/fitxers/documents/constitucio/copy_of_constitucio-dandorra-catala.pdf"
+      },
+      {
+        "nom": "Llei d'ordenació de l'ús de la llengua oficial (1999)",
+        "url": "https://www.consellgeneral.ad/fitxers/documents/lleis-1989-2002/llei-dordenacio-de-lus-de-la-llengua-oficial.pdf"
+      }
     ]
   },
   {
     "id": "art-sagrada-familia-alçada",
     "data": "2026-10-15",
     "categoria": "Cultura",
-    "titol": "La torre de Jesucrist de la Sagrada Família: 172,5 metres d'alçada projectada",
+    "titol": "La torre de Jesucrist de la Sagrada Família: 172,5 metres, l'església més alta del món",
     "explicacio": [
       "Antoni Gaudí va dissenyar el temple de la Sagrada Família de Barcelona de manera que la torre central, dedicada a Jesucrist, assolís els 172,5 metres d'alçada, just per sota dels 177 metres de la muntanya de Montjuïc.",
-      "Segons la voluntat documentada de l'arquitecte, l'obra humana no havia de superar l'obra de la natura en l'horitzó de la ciutat, un criteri que va determinar les cotes màximes del conjunt de torres."
+      "Segons la voluntat documentada de l'arquitecte, l'obra humana no havia de superar l'obra de la natura en l'horitzó de la ciutat, un criteri que va determinar les cotes màximes del conjunt de torres.",
+      "El febrer de 2026 es va col·locar l'última peça de la creu de quatre braços que corona la torre, de 17 metres d'alçada i 13,5 d'amplada. Amb els 172,5 metres, la Sagrada Família ha superat la catedral d'Ulm (uns 162 metres) i s'ha convertit en l'església més alta del món."
+    ],
+    "fonts": [
+      {
+        "nom": "Sagrada Família: la torre de Jesucrist",
+        "url": "https://sagradafamilia.org/ca/-/la-torre-de-jesucrist-assoleix-els-135-metres-d-alcaria"
+      },
+      {
+        "nom": "Blog de la Sagrada Família: fases de la construcció",
+        "url": "https://blog.sagradafamilia.org/en/phases-construction-jesus-tower/"
+      }
     ]
   },
   {
@@ -178,6 +296,12 @@
     "explicacio": [
       "La codificació UTF-8 va ser dissenyada el setembre de 1992 per Ken Thompson i Rob Pike per representar tots els caràcters de l'estàndard Unicode utilitzant d'un a quatre bytes per caràcter.",
       "El seu disseny és compatible amb ASCII i permet escriure sense problemes caràcters propis del català com «ç», «à», «è», «é», «í», «ò», «ó», «ú» i el punt volat «·» arreu del web."
+    ],
+    "fonts": [
+      {
+        "nom": "Rob Pike: història de l'UTF-8 (2003)",
+        "url": "https://www.cl.cam.ac.uk/~mgk25/ucs/utf-8-history.txt"
+      }
     ]
   },
   {
@@ -198,6 +322,16 @@
     "explicacio": [
       "Els accents diacrítics s'utilitzen per diferenciar paraules que s'escriuen amb les mateixes lletres però tenen categories gramaticals o significats diferents, com «mà» (extremitat) i «ma» (possessiu).",
       "Amb l'ortografia de l'Institut d'Estudis Catalans aprovada el 2016, es va reduir dràsticament la llista de monosíl·labs amb accent diacrític per simplificar-ne l'ús quotidià."
+    ],
+    "fonts": [
+      {
+        "nom": "IEC: nota de premsa de l'Ortografia catalana",
+        "url": "https://www.iec.cat/Comunicacio_IEC/nota_premsa_ortografia_definitiva_corr.pdf"
+      },
+      {
+        "nom": "UOC: resum de les novetats ortogràfiques",
+        "url": "https://www.uoc.edu/ca/serveis/llengua-estil/criteris/ortografia/resum-novetats"
+      }
     ]
   },
   {
@@ -238,6 +372,16 @@
     "explicacio": [
       "El 16 de novembre de 2010, la UNESCO va inscriure els castells —les torres humanes aixecades principalment a Catalunya— a la Llista representativa del Patrimoni Cultural Immaterial de la Humanitat.",
       "La pràctica castellera, documentada des del segle XVIII a partir dels balls de valencians del Camp de Tarragona, es basa en la col·laboració intergeneracional i en una estructura on la «pinya» dona estabilitat i seguretat a la base."
+    ],
+    "fonts": [
+      {
+        "nom": "UNESCO: Els castells (Llista representativa, 2010)",
+        "url": "https://ich.unesco.org/fr/RL/les-castells-00364"
+      },
+      {
+        "nom": "Patrimoni cultural, Generalitat de Catalunya",
+        "url": "https://patrimoni.gencat.cat/en/node/1414"
+      }
     ]
   },
   {
@@ -868,6 +1012,16 @@
     "explicacio": [
       "Publicat el 1932 sota la direcció de Pompeu Fabra i amb el suport de l'Institut d'Estudis Catalans, aquest diccionari va culminar el procés de codificació del català modern.",
       "Va establir un model lèxic unitari i rigorós que equilibrava la llengua viva dels parlants amb la tradició literària clàssica i el rigor científic."
+    ],
+    "fonts": [
+      {
+        "nom": "Gran Enciclopèdia Catalana: Diccionari general de la llengua catalana",
+        "url": "https://www.enciclopedia.cat/EC-GEC-0022454"
+      },
+      {
+        "nom": "UPF: Portal Pompeu Fabra",
+        "url": "https://www.upf.edu/en/web/portalpompeufabra"
+      }
     ]
   },
   {
@@ -948,6 +1102,12 @@
     "explicacio": [
       "Moltes de les tradicions nadalenques catalanes combinen arrels cristianes amb antics rituals pagans vinculats al solstici d'hivern, el moment de l'any en què els dies tornen a allargar-se.",
       "El tió de Nadal simbolitzava originalment el tronc que escalfava la llar durant les nits més llargues i que oferia abundància en forma de cendres fertilitzants i dolços, mentre que els canelons de Sant Esteve van néixer al segle XIX a Barcelona com una recepta d'aprofitament de les carns del rostit de Nadal."
+    ],
+    "fonts": [
+      {
+        "nom": "Ajuntament de Barcelona: el pessebre",
+        "url": "https://barcelona.cat/culturapopular/en/festivals-and-traditions/festival-characters-and-elements/nativity-scene"
+      }
     ]
   },
   {
@@ -1004,10 +1164,17 @@
     "id": "art-carles-puigdemont-trajectoria",
     "data": "2026-12-14",
     "categoria": "Política",
-    "titol": "Carles Puigdemont: del periodisme i l'alcaldia de Girona a Waterloo",
+    "titol": "Carles Puigdemont: del periodisme i l'alcaldia de Girona a l'exili i el retorn",
     "explicacio": [
       "Abans d'esdevenir el 130è president de la Generalitat de Catalunya (2016–2017), Carles Puigdemont va treballar com a periodista, va impulsar l'Agència Catalana de Notícies (ACN) i va ser alcalde de Girona entre 2011 i 2016.",
-      "Com a figura central del procés independentista i del referèndum de l'1 d'octubre de 2017, es va traslladar a Bèlgica després de la declaració d'independència i l'aplicació de l'article 155, des d'on ha continuat liderant Junts per Catalunya i exercint d'eurodiputat."
+      "Com a figura central del procés independentista i del referèndum de l'1 d'octubre de 2017, es va traslladar a Bèlgica després de la declaració d'independència i l'aplicació de l'article 155. Des d'allà va continuar liderant Junts per Catalunya i va ser eurodiputat.",
+      "El 12 de desembre de 2026, després de l'aplicació de la llei d'amnistia, va tornar a Catalunya, nou anys després de marxar."
+    ],
+    "fonts": [
+      {
+        "nom": "3Cat: el retorn de Puigdemont després de 9 anys",
+        "url": "https://www.3cat.cat/3catinfo/el-retorn-de-puigdemont-despres-de-9-anys-dexili-que-implica-i-com-sha-arribat-fins-aqui/noticia/3444649/"
+      }
     ]
   },
   {

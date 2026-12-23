@@ -373,6 +373,9 @@
       margin-bottom: 1rem;
     }
 
+    .card-fonts { font-size: .86rem; color: #555; border-top: 1.5px dashed #ccc; padding-top: 10px; margin-top: 14px; }
+    .card-fonts a { color: #333; }
+    .avis-desfasat { font-size: .9rem; color: #555; max-width: 640px; margin: 6px auto 14px; text-align: center; }
     .card-body p:last-child {
       margin-bottom: 0;
     }
@@ -554,6 +557,7 @@
       </div>
 
       <p class="subtitle">Curiositats de llengua, geografia i cultura que no sabies que volies saber</p>
+      <p class="avis-desfasat">Alguna informació pot estar desfasada: cada article explica el que se sabia el dia que es va publicar. Quan n'hi ha, les fonts surten al final de l'article.</p>
 
       <div class="search-wrap" role="search">
         <svg class="search-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
@@ -731,6 +735,7 @@
             <h2 class="card-title">${ressalta(art.titol, termes)}</h2>
             <div class="card-body">
               ${paragrafs}
+              ${Array.isArray(art.fonts) && art.fonts.length ? `<p class="card-fonts"><b>Fonts:</b> ${art.fonts.map(f => `<a href="${encodeURI(f.url)}" target="_blank" rel="noopener">${f.nom.replace(/[<>&]/g, "")}</a>`).join(" · ")}</p>` : ""}
             </div>
 
             <div class="card-footer">
