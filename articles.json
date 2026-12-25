@@ -1,5 +1,74 @@
 [
   {
+    "id": "art-raspberry-pi",
+    "data": "2026-12-25",
+    "categoria": "Tecnologia",
+    "titol": "Què és una Raspberry Pi, l'ordinador de la mida d'una galeta?",
+    "explicacio": [
+      "La Raspberry Pi és un ordinador sencer en una placa més o menys de la mida d'una targeta de crèdit. La idea va néixer el 2006 al Laboratori d'Informàtica de la Universitat de Cambridge, i el 2009 es va crear la Raspberry Pi Foundation amb un objectiu clar: fer un ordinador molt barat per aprendre a programar.",
+      "Es va posar a la venda el 29 de febrer de 2012. Els seus creadors esperaven fer-ne només unes 1.000 unitats, per animar més joves a estudiar informàtica a Cambridge, però el primer dia les botigues van rebre més de 100.000 comandes. Dotze anys després se n'havien venut uns 57 milions.",
+      "Avui es fa servir a escoles, a fàbriques i a casa, per exemple com a servidor petit que gasta molt poc corrent. /mehillana en té una des del dia de Nadal del 2026."
+    ],
+    "fonts": [
+      {
+        "nom": "Tom's Hardware: Raspberry Pi celebra 12 anys i 61 milions d'unitats",
+        "url": "https://www.tomshardware.com/raspberry-pi/raspberry-pi-celebrates-12-years-as-sales-break-61-million-units"
+      },
+      {
+        "nom": "TechRadar: Eben Upton parla dels cinc primers anys de Raspberry Pi",
+        "url": "https://techradar.com/news/we-were-a-community-before-the-pi-ceo-eben-upton-on-five-years-of-raspberry-pi"
+      },
+      {
+        "nom": "Tom's Hardware: Raspberry Pi arriba als 25 milions",
+        "url": "https://www.tomshardware.com/news/raspberry-pi-25-million-sold,38724.html"
+      }
+    ]
+  },
+  {
+    "id": "art-adreces-192-168",
+    "data": "2026-12-25",
+    "categoria": "Tecnologia",
+    "titol": "Per què gairebé tots els aparells de casa tenen una adreça que comença per 192.168?",
+    "explicacio": [
+      "Cada aparell connectat a una xarxa té una adreça IP, com si fos el número de la casa. Però a internet no hi ha prou adreces per a tots els mòbils, ordinadors i teles del món. Per això, el febrer de 1996 un document tècnic, l'RFC 1918, va reservar tres blocs d'adreces només per a xarxes privades: les que comencen per 10, les que van de 172.16 a 172.31 i les que comencen per 192.168.",
+      "Aquestes adreces no es fan servir mai a l'internet públic, així que cada casa del món pot repetir les mateixes. El router és qui fa de porter: té una adreça pública cap a fora i reparteix adreces privades a dins. El bloc 192.168 té 65.536 adreces, moltes més de les que necessita una casa."
+    ],
+    "fonts": [
+      {
+        "nom": "RFC 1918: Address Allocation for Private Internets (IETF, 1996)",
+        "url": "https://www.rfc-editor.org/rfc/rfc1918"
+      },
+      {
+        "nom": "IANA: Private-use IP addresses",
+        "url": "https://www.iana.org/help/private-addresses"
+      },
+      {
+        "nom": "Viquipèdia (anglès): Private network",
+        "url": "https://en.wikipedia.org/wiki/Private_network"
+      }
+    ]
+  },
+  {
+    "id": "art-xifratge-extrem-a-extrem",
+    "data": "2026-12-25",
+    "categoria": "Tecnologia",
+    "titol": "Què vol dir que un missatge va «xifrat d'extrem a extrem»?",
+    "explicacio": [
+      "Vol dir que el missatge es tanca amb clau al teu aparell i només s'obre a l'aparell de la persona que el rep. Els dos «extrems» són el teu mòbil o ordinador i el de l'altra persona. Pel camí pot passar per molts servidors, però cap d'ells el pot llegir, ni tan sols l'empresa que fa l'aplicació.",
+      "És com enviar una capsa tancada amb un cadenat que només pot obrir la teva amiga: els carters la veuen passar, però no hi poden mirar a dins. És diferent de l'HTTPS, el cadenat que veus al navegador: aquest protegeix el viatge fins al servidor, però allà la informació es pot desxifrar. Naan i Meh OS, de /mehillana, xifren els missatges d'extrem a extrem."
+    ],
+    "fonts": [
+      {
+        "nom": "Proton: Què és el xifratge d'extrem a extrem i com funciona (en castellà)",
+        "url": "https://proton.me/blog/es-es/what-is-end-to-end-encryption"
+      },
+      {
+        "nom": "Tuta: Què és el xifratge d'extrem a extrem i per què és important (en castellà)",
+        "url": "https://tuta.com/es/blog/what-is-end-to-end-encryption-why-it-matters"
+      }
+    ]
+  },
+  {
     "id": "art-marato-2026",
     "data": "2026-12-23",
     "categoria": "Actualitat",
