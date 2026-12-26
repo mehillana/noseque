@@ -793,6 +793,7 @@
       } else {
         actual.actiu = true;
         actual.count += 1;
+        if (window.MehCartera) MehCartera.guanya('noseque');
       }
 
       reaccions[id] = actual;
@@ -850,5 +851,6 @@
       });
     })();
   </script>
+<script src="/mehillana/cartera/cartera.js" defer></script>
 </body>
 </html>
